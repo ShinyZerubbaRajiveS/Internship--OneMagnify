@@ -1,0 +1,14 @@
+2024-07-05 16:38:17 INFO     QUERY STARTED
+
+2024-07-05 16:38:18 INFO     SUCCESSFUL CONNECTION
+
+2024-07-05 16:38:18 INFO     customer_data1.csv and customer_data2.csv are joined and loaded into customer_staging
+
+2024-07-05 16:38:18 INFO     50 rows successfully loaded into customer_staging
+
+2024-07-05 16:38:18 INFO     number of rows with invalid phone_no: 11
+
+2024-07-05 16:38:18 INFO     Number of rows with invalid email address: 3
+
+2024-07-05 16:38:18 ERROR    Error occured
+

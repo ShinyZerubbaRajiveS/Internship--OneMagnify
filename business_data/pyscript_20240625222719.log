@@ -1,0 +1,20 @@
+2024-06-25 22:27:19 INFO     QUERY STARTED
+
+2024-06-25 22:27:19 INFO     SUCCESSFUL CONNECTION
+
+2024-06-25 22:27:19 INFO     staging table truncated successfully
+
+2024-06-25 22:27:19 INFO     working with fileC:\Users\zerub\OneDrive\Desktop\Internship_Onemagnify\business_data\data_csv.csv
+
+2024-06-25 22:27:19 INFO     working with script COPY business_staging FROM STDIN WITH (FORMAT csv, HEADER);
+
+2024-06-25 22:27:19 INFO     Number of rows copied into business_staging is: 1036
+
+2024-06-25 22:27:19 INFO     SUCCESSFUL PROCEDURE CALL
+
+2024-06-25 22:27:19 INFO     file data_csv.csv loaded into business_history from business_staging
+
+2024-06-25 22:27:20 INFO     email sent
+
+2024-06-25 22:27:20 INFO     Query finished
+

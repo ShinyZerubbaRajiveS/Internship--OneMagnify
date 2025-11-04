@@ -1,0 +1,18 @@
+a.CSV file - will be placed in server
+ 
+b.Create staging table with all columns according to input file and all data types configured to TEXT
+
+c.Create History table which will have respective data types according to data along with inserted_date and inserted_by columns.
+  Note : Learn create table and data types in Postgresql
+ 
+d.Create procedure to validate data in staging table and load history table from staging table.
+  Note : Learn DB table insert,procedure creation and exception handling.
+
+e.Create python script to 
+  1.connect DB - Learn function,Connection string,psycopg2.connect
+  2.create log - Learn logging.basicConfig
+  3.truncate staging table before loading file. - Learn cursor.execute
+  4.Load file in Postgresql temporary or staging table. - Learn executing sql commands through python
+  5.execute procedure
+  6.send success email or error email. - Learn email configuration - sending email from python
+  7.send email if input file is not available.

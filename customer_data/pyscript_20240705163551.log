@@ -1,0 +1,20 @@
+2024-07-05 16:35:51 INFO     QUERY STARTED
+
+2024-07-05 16:35:51 INFO     SUCCESSFUL CONNECTION
+
+2024-07-05 16:35:51 INFO     customer_data1.csv and customer_data2.csv are joined and loaded into customer_staging
+
+2024-07-05 16:35:51 INFO     50 rows successfully loaded into customer_staging
+
+2024-07-05 16:35:51 INFO     number of rows with invalid phone_no: 11
+
+2024-07-05 16:35:51 INFO     Number of rows with invalid email address: 3
+
+2024-07-05 16:35:51 INFO     36 rows successfully loaded into customer_history
+
+2024-07-05 16:35:51 INFO     14 invalid data loaded into invalid_table
+
+2024-07-05 16:35:53 INFO     email sent
+
+2024-07-05 16:35:53 INFO     Query finished
+
